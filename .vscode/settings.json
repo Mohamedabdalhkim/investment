@@ -1,0 +1,8 @@
+{
+  "cmake.sourceDirectory": "${workspaceFolder}/windows",
+  "dart.showTodos": false,
+  "java.configuration.updateBuildConfiguration": "interactive",
+  "terminal.integrated.env.windows": {
+    "PUB_CACHE": "D:\\Pub\\Cache"
+  }
+}

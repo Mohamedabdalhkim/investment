@@ -1,0 +1,16 @@
+{
+  "folders": [
+	{
+		"path": "../../../../.."
+	},
+	{
+		"path": "C:/Users/Omar2/OneDrive/Desktop/fikraty-back"
+	}
+],
+  "settings": {
+    "dart.showTodos": false,
+    "terminal.integrated.env.windows": {
+      "PUB_CACHE": "D:\\Pub\\Cache"
+    }
+  }
+}
